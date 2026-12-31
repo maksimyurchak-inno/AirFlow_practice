@@ -7,6 +7,7 @@ not included in this repository.
 ## Workflow
 
 ![Process reviews DAG graph](process_reviews_dag-graph.png)
+![DAG status screenshot](DAG_screenshot.png)
 
 1. `process_reviews_dag` waits for
    `data/incoming/tiktok_google_play_reviews.csv` using the `fs_incoming`
