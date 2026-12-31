@@ -1,0 +1,10 @@
+# Pins the Python, Airflow, Pandas, and MongoDB dependencies for the project.
+# Install with Airflow constraints:
+# pip install -r requirements.txt --constraint "https://raw.githubusercontent.com/apache/airflow/constraints-3.4.0/constraints-3.12.txt"
+apache-airflow==3.4.0
+apache-airflow-providers-mongo==5.5.1
+apache-airflow-providers-standard==1.21.0
+apache-airflow-common-compat==1.23.0
+pandas==3.1.2
+numpy==2.6.0
+pymongo==4.20.3

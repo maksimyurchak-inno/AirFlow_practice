@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Airflow local state
+logs/
+airflow.cfg
+airflow.db
+airflow.db-shm
+airflow.db-wal
+simple_auth_manager_passwords.json.generated
+
+# Local input and generated pipeline data
+/data/incoming/*
+!/data/incoming/.gitkeep
+/data/staging/*
+!/data/staging/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
